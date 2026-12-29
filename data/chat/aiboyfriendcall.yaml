@@ -1,0 +1,24 @@
+id: aiboyfriendcall
+name: AI Boyfriend Call
+category: chat
+url: https://aiboyfriendcall.com
+summary: "Daily 30s live bidirectional voice call, 3 warm-up text turns, and 1 portrait preview free with no sign-up."
+free_type: permanent
+limits: "3 daily warm-up text turns, 1 daily 30s live voice call, and 1 daily portrait preview ($0, no sign-up); one-time passes from $9.90"
+access:
+- web
+requires:
+  account: false
+  credit_card: false
+  phone: null
+tos: ok
+affiliation: none
+status: unverified
+last_verified: '2026-12-29'
+added: '2026-12-29'
+notes: "100% SFW fictional AI roleplay studio. No subscription; optional non-expiring passes from $9.90 (30 cr)."
+evidence:
+- url: https://aiboyfriendcall.com/llms.txt
+  quote: "Voicemail previews, 3 daily warm-up text turns, 1 daily 30s live bidirectional voice call, and 1 daily custom dream boyfriend portrait preview."
+  note: "Official free trial summary in llms.txt."
+  checked: '2026-12-29'
