@@ -1,0 +1,26 @@
+id: nene-video
+name: NENE Video
+category: video
+url: https://nene.video/
+signup_url: https://nene.video/
+summary: "Browser-based 60fps AI motion graphics studio, free local quick editor, and zero-auth read-only remote MCP server."
+free_type: permanent
+limits: "Browser previews, local quick editor, and hosted read-only MCP storyboard/snippet tools are free with no sign-up required (3 preview keyframes/hr per IP); paid credit packs are optional for cloud renders."
+access:
+  - web
+  - api
+requires:
+  account: false
+  credit_card: false
+  phone: false
+tos: ok
+data_use: "Zero login required for browser previews and read-only MCP tools; local quick edit runs client-side in the browser."
+affiliation: maintainer
+status: unverified
+last_verified: null
+added: '2026-12-29'
+notes: "Submitted by maintainer of NENE Video. Offers permanent free browser previews, local client-side editing, and a zero-auth read-only Streamable HTTP MCP server at https://mcp.nene.video/mcp."
+evidence:
+  - url: https://nene.video/can-claude-make-videos
+    quote: "Zero-auth, read-only remote MCP server"
+    checked: '2026-12-29'
