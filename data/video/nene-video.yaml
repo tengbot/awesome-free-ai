@@ -5,7 +5,7 @@ url: https://nene.video/
 signup_url: https://nene.video/
 summary: "Browser-based 60fps AI motion graphics studio, free local quick editor, and zero-auth read-only remote MCP server."
 free_type: permanent
-limits: "Browser previews, local quick editor, and hosted read-only MCP storyboard/snippet tools are free with no sign-up required (3 preview keyframes/hr per IP); paid credit packs are optional for cloud renders."
+limits: Free preview images, 60fps motion snippets & storyboard planning (rate-limited, no sign-up). Paid credit packs for full renders.
 access:
   - web
   - api
