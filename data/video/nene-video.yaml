@@ -14,7 +14,7 @@ requires:
   credit_card: false
   phone: null
 tos: ok
-data_use: "Privacy policy: does not sell personal data or use inputs to train AI models; uploaded photos are used only for generation and deleted within 24 hours."
+data_use: null
 affiliation: none
 status: unverified
 last_verified: null
