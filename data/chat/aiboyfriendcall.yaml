@@ -12,7 +12,7 @@ requires:
   credit_card: false
   phone: null
 tos: ok
-data_use: "Live voice audio is processed ephemerally, not archived, and not used for biometric voiceprint training; guest memory notes stay in browser localStorage; personal data is not sold."
+data_use: null
 affiliation: none
 status: unverified
 last_verified: null
