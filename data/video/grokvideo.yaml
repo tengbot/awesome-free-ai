@@ -12,7 +12,7 @@ requires:
   credit_card: false
   phone: null
 tos: ok
-data_use: "Privacy policy: does not sell personal data, does not use uploaded photos to train models, and does not publish generations; prompts and photos are sent to a third-party AI model provider."
+data_use: null
 affiliation: none
 status: unverified
 last_verified: null
